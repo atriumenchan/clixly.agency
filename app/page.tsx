@@ -60,6 +60,24 @@ export default async function Home() {
           </svg>
         </figure>
 
+        <section className="mx-auto max-w-[1180px] px-5 py-12 sm:px-8" aria-label="Illustrative issue">
+          <p className="text-[12px] uppercase tracking-[0.14em] text-faint">This issue · illustrative · not live traffic</p>
+          <dl className="mt-4 grid border border-ink sm:grid-cols-3">
+            {[
+              ["Clicks", "1", "The first line of the issue."],
+              ["Approved conversions", "1", "A postback that named the click."],
+              ["Margin", "revenue − payout", "Rejected rows stay at zero."],
+            ].map(([label, value, note]) => (
+              <div key={label} className="border-b border-ink px-4 py-4 last:border-b-0 sm:border-b-0 sm:border-r sm:last:border-r-0">
+                <dt className="text-[12px] text-faint">{label}</dt>
+                <dd className="mt-2 font-display text-[1.8rem] leading-none">{value}</dd>
+                <dd className="mt-2 text-[13px] text-muted">{note}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-3 text-[13px] text-muted">The signed-in issue uses these three fields from the database. This row is the shape, not a customer count.</p>
+        </section>
+
         <section id="the-click" className="mx-auto grid max-w-[1180px] gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[0.35fr_1fr]">
           <p className="font-display text-[4rem] leading-none text-faint">01</p>
           <div>
