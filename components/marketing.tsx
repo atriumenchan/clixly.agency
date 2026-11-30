@@ -42,7 +42,7 @@ export function MarketingFooter() {
           <p className="mt-3 max-w-xs text-[14px] leading-relaxed text-muted">Advertising measurement. The click the ad sent, and the conversion you count, are one record.</p>
         </div>
         <FooterColumn title="Issue" links={NAV.map((item) => [item.label, item.href])} />
-        <FooterColumn title="Desk" links={[["Sign in", "/login"], ["Redirect specification", "/click-tracker"], ["Terms", "/terms"], ["Privacy", "/privacy"], ["marketing@clixly.agency", "mailto:marketing@clixly.agency"]]} />
+        <FooterColumn title="Desk" links={[["Sign in", "/login"], ["Documentation", "/docs"], ["Redirect specification", "/click-tracker"], ["Terms", "/terms"], ["Privacy", "/privacy"], ["marketing@clixly.agency", "mailto:marketing@clixly.agency"]]} />
       </div>
       <div className="border-t border-ink">
         <p className="mx-auto flex max-w-[1180px] flex-wrap justify-between gap-2 px-5 py-4 text-[12px] text-muted sm:px-8">

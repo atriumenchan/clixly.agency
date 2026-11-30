@@ -50,6 +50,14 @@ export default async function Home() {
         <figure className="border-b border-ink">
           <img src="/photos/typewriter.jpg" alt="A typewriter with a blank sheet rolled in, before the issue has any words." className="max-h-[560px] w-full object-cover object-[center_30%]" />
           <figcaption className="mx-auto max-w-[1180px] px-5 py-2 text-[12px] text-faint sm:px-8">Photograph, Unsplash License. The issue starts blank. The click is the first line.</figcaption>
+          <svg viewBox="0 0 960 88" className="mx-auto h-auto w-full max-w-[1180px]" role="img" aria-label="The issue runs from the buy, to the click, to the conversion, to the margin.">
+            <rect width="960" height="88" fill="#f7f4ee" />
+            <text x="32" y="52" fill="#141414" fontFamily="Newsreader, Georgia, serif" fontSize="28">Buy</text>
+            <text x="250" y="52" fill="#141414" fontFamily="Newsreader, Georgia, serif" fontSize="28">Click</text>
+            <text x="500" y="52" fill="#141414" fontFamily="Newsreader, Georgia, serif" fontSize="28">Conversion</text>
+            <text x="780" y="52" fill="#141414" fontFamily="Newsreader, Georgia, serif" fontSize="28">Margin</text>
+            <path d="M120 44 H230 M340 44 H480 M690 44 H760" stroke="#141414" strokeWidth="1" />
+          </svg>
         </figure>
 
         <section id="the-click" className="mx-auto grid max-w-[1180px] gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[0.35fr_1fr]">
