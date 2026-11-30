@@ -1,0 +1,26 @@
+{
+  "version": "2",
+  "transparencyParam": "redirection_url",
+  "forceParam": "force_transparent",
+  "nonForeignParams": [
+    "click_id",
+    "campaign_id"
+  ],
+  "certifiedPaths": [
+    "/t/:code",
+    "/s/:code"
+  ],
+  "ownedDomains": [
+    "clixly.agency"
+  ],
+  "changelog": [
+    {
+      "version": "1",
+      "note": "notify Google before deploying"
+    },
+    {
+      "version": "2",
+      "note": "clixly.agency is the only owned click domain. notify Google before deploying"
+    }
+  ]
+}
