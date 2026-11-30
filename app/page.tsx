@@ -47,6 +47,11 @@ export default async function Home() {
           </div>
         </section>
 
+        <figure className="border-b border-ink">
+          <img src="/photos/typewriter.jpg" alt="A typewriter with a blank sheet rolled in, before the issue has any words." className="max-h-[560px] w-full object-cover object-[center_30%]" />
+          <figcaption className="mx-auto max-w-[1180px] px-5 py-2 text-[12px] text-faint sm:px-8">Photograph, Unsplash License. The issue starts blank. The click is the first line.</figcaption>
+        </figure>
+
         <section id="the-click" className="mx-auto grid max-w-[1180px] gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[0.35fr_1fr]">
           <p className="font-display text-[4rem] leading-none text-faint">01</p>
           <div>
@@ -101,6 +106,8 @@ export default async function Home() {
           <div className="mx-auto grid max-w-[1180px] gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[0.35fr_1fr]">
             <p className="font-display text-[4rem] leading-none text-faint">04</p>
             <div>
+              <img src="/photos/newspaper.jpg" alt="A stack of folded newspapers, the business section visible at the edge." className="mb-6 aspect-[16/9] w-full object-cover" />
+              <p className="mb-4 text-[12px] text-night-muted">Photograph, Unsplash License. The margin is a column in the issue, not a number invented for the cover.</p>
               <h2 className="font-display text-[2.6rem] font-medium leading-tight">Margin is revenue minus payout, on approved rows only.</h2>
               <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-night-muted">Reports are in IST. Group by hour, day, month, offer, affiliate, advertiser, goal, country, device, operating system, or source. Open a row to the clicks and conversions under it, then open one click. CSV follows the filters. Flagged and blocked clicks stay out of the totals. The public issue does not print a revenue figure.</p>
               <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-night-muted">A payout is a batch of approved conversions that are not already on a paid statement. A reversal is refused once that statement is paid. Rejected conversions never enter the batch.</p>
